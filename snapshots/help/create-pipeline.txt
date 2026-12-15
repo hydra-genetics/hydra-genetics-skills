@@ -10,7 +10,8 @@ Options:
                                 0.0.1]
   --min-snakemake-version TEXT  Min snakemake version, the pipeline will
                                 require snakemake >= this version and < the
-                                next major version  [default: 7.8.0]
+                                next major version. Must have the same major
+                                version as the default 7.8.0  [default: 7.8.0]
   -g, --git-user TEXT           User name of main git user(s)  [required]
   --no-git                      Do not create git repo
   -f, --force                   Overwrite output directory if it already
