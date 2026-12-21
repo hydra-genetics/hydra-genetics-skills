@@ -7,7 +7,7 @@ Options:
   --verbose                  Print verbose output to the console.
   -l, --log-file <filename>  Save a verbose log to a file.
   --debug / --no-debug
-  --help                     Show this message and exit.
+  -h, --help                 Show this message and exit.
 
 Commands:
   create-input-files   create input-files, samples.tsv and units.tsv

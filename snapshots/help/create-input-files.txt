@@ -65,4 +65,4 @@ Options:
                                 are visibly flagged rather than silently
                                 missing. Default: disabled, matches previous
                                 behaviour.
-  --help                        Show this message and exit.
+  -h, --help                    Show this message and exit.
