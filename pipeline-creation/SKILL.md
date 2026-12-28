@@ -77,12 +77,12 @@ hydra-genetics create-pipeline -n <name> -d "<description>" -a "<author>" -e <em
 | `-e, --email` | Author email(s) | Yes |
 | `-g, --git-user` | Git username | Yes |
 | `--version` | Initial version (default `0.0.1`) | No |
-| `--min-snakemake-version` | Min snakemake version (default `7.8.0`). Must be 1–3 dot-separated numbers (e.g. `7`, `7.8`, `7.8.0`); the pipeline then requires snakemake `>=` this version and `<` the next major version | No |
+| `--min-snakemake-version` | Min snakemake version (default `7.8.0`). Must be 1–3 dot-separated numbers with major version 7 (e.g. `7`, `7.8`, `7.8.0`); other majors, such as `8.0.0`, are rejected; the pipeline then requires snakemake `>=` this version and `<` the next major version | No |
 | `--no-git` | Skip local git repo init | No |
 | `-f, --force` | Overwrite existing output dir | No |
 | `-o, --outdir` | Output directory (default: pipeline name) | No |
 
-(Verified against hydra-genetics `v4.3.0`, `hydra_genetics/__main__.py`.) The required flags are interactive prompts if omitted — pass them explicitly so the command doesn't hang waiting for input.
+(Verified against hydra-genetics `v4.4.0`, `hydra_genetics/__main__.py`.) The required flags are interactive prompts if omitted — pass them explicitly so the command doesn't hang waiting for input.
 
 **The installed CLI wins over this table.** If `hydra-genetics` is installed, run `hydra-genetics --version` and `hydra-genetics create-pipeline --help` before scaffolding. If its flags or defaults differ from the table above, follow the CLI output and tell the user the skill is out of date.
 
