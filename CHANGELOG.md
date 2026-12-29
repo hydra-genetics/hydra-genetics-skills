@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/hydra-genetics/hydra-genetics-skills/compare/v1.0.1...v1.0.2) (2026-12-29)
+
+
+### Bug Fixes
+
+* document snakemake major version restriction ([6499612](https://github.com/hydra-genetics/hydra-genetics-skills/commit/6499612be19b12c86c6fade805605c03f4881368))
+
 ## [1.0.1](https://github.com/hydra-genetics/hydra-genetics-skills/compare/v1.0.0...v1.0.1) (2026-11-19)
 
 
