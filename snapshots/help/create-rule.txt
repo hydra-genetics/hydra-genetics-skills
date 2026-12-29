@@ -20,4 +20,4 @@ Options:
                       named after --command, --tool (if given) only selects
                       the .smk file, and stub workflow/scripts/<command>.py
                       and test_<command>.py are created
-  --help              Show this message and exit.
+  -h, --help          Show this message and exit.

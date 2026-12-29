@@ -56,7 +56,7 @@ rule example_rule:
 
 ## The `create-rule` CLI
 
-(Verified against hydra-genetics `v4.3.0`.)
+(Verified against hydra-genetics `v4.4.0`.)
 
 ```bash
 hydra-genetics create-rule -c <command> [-t <tool>] -m <module_name> -a "<author>" -e <email> [-o <outdir>] [--script]
